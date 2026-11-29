@@ -9,6 +9,18 @@
     "geom:bbox":"76.790059,45.53935,84.235593,51.718525",
     "geom:latitude":48.741631,
     "geom:longitude":80.061336,
+    "gn:admin1_code":"12510143",
+    "gn:asciiname":"Abai Region",
+    "gn:country_code":"KZ",
+    "gn:dem":570,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12510143,
+    "gn:latitude":49.28961,
+    "gn:longitude":79.33354,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Abai Region",
+    "gn:timezone":"Asia/Almaty",
     "iso:country":"KZ",
     "label:eng_x_preferred_longname":[
         "Abai Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Borodulikhinskiy (1108785305), Ayagozskiy (1108785459), Kokpektinskiy (1108785463), Zharminskiy (1108785467), Beskaragayskiy (1108785639), Semey (1108785641), Abayskiy (1108785727), Urdzharskiy (1108785729). Each member is assigned to the region its Wikidata item is located in (P131), read on 2026-11-26. A member without a Wikidata item is assigned to the region that GeoNames files most of the populated places inside its boundary under. Ayagozskiy (1108785459) and Semey (1108785641) have no Wikidata item and are assigned by GeoNames, with 80% and 64% of their places in Abai Region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12510143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510143"
         }
     ],
     "mz:hierarchy_label":1,
@@ -65,7 +82,7 @@
         }
     ],
     "wof:id":9895008366,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1795932806,
     "wof:name":"Abai",
     "wof:parent_id":85632307,
     "wof:placetype":"region",
