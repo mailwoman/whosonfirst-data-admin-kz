@@ -9,6 +9,18 @@
     "geom:bbox":"76.176966,43.757811,82.587726,47.289027",
     "geom:latitude":45.546206,
     "geom:longitude":78.94868,
+    "gn:admin1_code":"12510144",
+    "gn:asciiname":"Jetisu Region",
+    "gn:country_code":"KZ",
+    "gn:dem":408,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12510144,
+    "gn:latitude":45.65465,
+    "gn:longitude":78.68622,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Jetisu Region",
+    "gn:timezone":"Asia/Almaty",
     "iso:country":"KZ",
     "label:eng_x_preferred_longname":[
         "Zhetisu Region"
@@ -32,6 +44,11 @@
         {
             "citation":"The union of the Who's On First county records Koksuskiy (1108785405), Aksuskiy (1108785407), Panfilovskiy (1108785409), Alakolskiy (1108785413), Karatal`skiy (1108785415), Sarkandskiy (1108785417), Kerbulakskiy (1108785423), Taldyqorghan (1108785635). Each member is assigned to the region its Wikidata item is located in (P131), read on 2026-11-26. A member without a Wikidata item is assigned to the region that GeoNames files most of the populated places inside its boundary under.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12510144: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510144"
         }
     ],
     "mz:hierarchy_label":1,
@@ -67,7 +84,7 @@
         }
     ],
     "wof:id":9895008367,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1795932806,
     "wof:name":"Zhetisu",
     "wof:parent_id":85632307,
     "wof:placetype":"region",
