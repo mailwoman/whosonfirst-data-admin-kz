@@ -26,6 +26,12 @@
     "lbl:bbox":"69.75602,51.43495,69.79602,51.47495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8713177799230: \"1af0d80a-919a-4aaa-909a-fe32d56a6ce2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1537317
+        "gn:id":1537317,
+        "ovtr:id":"1af0d80a-919a-4aaa-909a-fe32d56a6ce2"
     },
     "wof:country":"KZ",
     "wof:geomhash":"60f224a70f4403b5314f740d14fa49f5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343773419,
-    "wof:lastmodified":1566591234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zelenoye",
     "wof:parent_id":1108785391,
     "wof:placetype":"locality",

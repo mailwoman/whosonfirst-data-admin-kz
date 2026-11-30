@@ -26,6 +26,12 @@
     "lbl:bbox":"68.11849,41.02143,68.15849,41.06143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848176775176: \"909b5987-5989-40da-8553-66440c221429\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1532029
+        "gn:id":1532029,
+        "ovtr:id":"909b5987-5989-40da-8553-66440c221429"
     },
     "wof:country":"KZ",
     "wof:geomhash":"81bb5acb9503dd4def406211e7ff11ec",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327222725,
-    "wof:lastmodified":1566591122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karasakhal",
     "wof:parent_id":1108785365,
     "wof:placetype":"locality",

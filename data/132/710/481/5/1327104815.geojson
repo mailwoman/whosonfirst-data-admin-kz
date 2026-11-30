@@ -26,6 +26,12 @@
     "lbl:bbox":"81.37378,47.004,81.41378,47.044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761915692739: \"c70486bf-dd01-43ff-82a1-499b4693703e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8561311
+        "gn:id":8561311,
+        "ovtr:id":"c70486bf-dd01-43ff-82a1-499b4693703e"
     },
     "wof:country":"KZ",
     "wof:geomhash":"22d64a7a641bf9808a34c09b36d0950e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327104815,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhogharghy-Eginsu",
     "wof:parent_id":1108785729,
     "wof:placetype":"locality",

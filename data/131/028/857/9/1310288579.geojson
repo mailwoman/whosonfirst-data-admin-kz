@@ -26,6 +26,12 @@
     "lbl:bbox":"67.15694,43.81472,67.19694,43.85472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019649068938: \"a34243c7-ddbd-4c1e-985e-79f10120b6ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,7 +66,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516891
+        "gn:id":1516891,
+        "ovtr:id":"a34243c7-ddbd-4c1e-985e-79f10120b6ac"
     },
     "wof:country":"KZ",
     "wof:geomhash":"2599da7641dc8f838c2b2ee9fed1634f",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1310288579,
-    "wof:lastmodified":1566591858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pervoye Maya",
     "wof:parent_id":1108785669,
     "wof:placetype":"locality",

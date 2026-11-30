@@ -26,6 +26,12 @@
     "lbl:bbox":"81.16948,47.32244,81.20948,47.36244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796874438623: \"0bf4a6f3-5682-4693-89ae-1dc87e2c7219\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1520535
+        "gn:id":1520535,
+        "ovtr:id":"0bf4a6f3-5682-4693-89ae-1dc87e2c7219"
     },
     "wof:country":"KZ",
     "wof:geomhash":"80107ef41caa499ab70ee45e5013360d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343534519,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarabuyrat",
     "wof:parent_id":1108785729,
     "wof:placetype":"locality",

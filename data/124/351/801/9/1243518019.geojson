@@ -26,6 +26,12 @@
     "lbl:bbox":"73.22601,42.85075,73.26601,42.89075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145028283549: \"df29169b-ea37-4bdb-afd2-f37ad649555a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8220813
+        "gn:id":8220813,
+        "ovtr:id":"df29169b-ea37-4bdb-afd2-f37ad649555a"
     },
     "wof:country":"KZ",
     "wof:geomhash":"f3a0aa49fb14191ece7b050915a32d34",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243518019,
-    "wof:lastmodified":1566592075,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarymoldaev",
     "wof:parent_id":1108785319,
     "wof:placetype":"locality",

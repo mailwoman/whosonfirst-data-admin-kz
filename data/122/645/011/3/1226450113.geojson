@@ -26,6 +26,12 @@
     "lbl:bbox":"68.96737,52.67167,69.00737,52.71167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065022296247: \"c047f6f1-d657-4309-a731-efd3df0d22ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1525964
+        "gn:id":1525964,
+        "ovtr:id":"c047f6f1-d657-4309-a731-efd3df0d22ad"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1226450113,
-    "wof:lastmodified":1706240332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aydabul",
     "wof:parent_id":1108785721,
     "wof:placetype":"locality",

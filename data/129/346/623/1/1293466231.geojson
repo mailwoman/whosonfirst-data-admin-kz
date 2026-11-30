@@ -26,6 +26,12 @@
     "lbl:bbox":"61.54489,52.92857,61.58489,52.96857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573129809124: \"8c1d9822-1253-4651-a25e-56809418fcde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11417990
+        "gn:id":11417990,
+        "ovtr:id":"8c1d9822-1253-4651-a25e-56809418fcde"
     },
     "wof:country":"KZ",
     "wof:geomhash":"69a33ee6146017bb2cf8b70bdf286a8c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293466231,
-    "wof:lastmodified":1566591357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Podgornyy",
     "wof:parent_id":1108785661,
     "wof:placetype":"locality",

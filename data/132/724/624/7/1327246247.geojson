@@ -26,6 +26,12 @@
     "lbl:bbox":"51.14667,50.93,51.18667,50.97",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164091183467: \"f92968f3-0828-4418-babd-0d8a92265c67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":609337
+        "gn:id":609337,
+        "ovtr:id":"f92968f3-0828-4418-babd-0d8a92265c67"
     },
     "wof:country":"KZ",
     "wof:geomhash":"4ec841675eb09c4fc57aa5f3cdb9597c",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1327246247,
-    "wof:lastmodified":1566591134,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kolesov",
     "wof:parent_id":1108785331,
     "wof:placetype":"locality",

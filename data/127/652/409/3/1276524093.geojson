@@ -26,6 +26,12 @@
     "lbl:bbox":"72.47188,43.06747,72.51188,43.10747",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8362411561952: \"5829081b-9708-4a7e-9f9f-360ef79117ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11010440
+        "gn:id":11010440,
+        "ovtr:id":"5829081b-9708-4a7e-9f9f-360ef79117ec"
     },
     "wof:country":"KZ",
     "wof:geomhash":"f4f43acebe48dcbb13fc0649a88d3956",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276524093,
-    "wof:lastmodified":1566591520,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abulkair",
     "wof:parent_id":1108785489,
     "wof:placetype":"locality",

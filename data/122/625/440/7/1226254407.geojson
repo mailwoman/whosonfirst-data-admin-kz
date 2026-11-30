@@ -26,6 +26,12 @@
     "lbl:bbox":"71.13274,53.08542,71.17274,53.12542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359819927264: \"c0390510-97a8-408c-89f6-46578a6324b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1525912
+        "gn:id":1525912,
+        "ovtr:id":"c0390510-97a8-408c-89f6-46578a6324b8"
     },
     "wof:country":"KZ",
     "wof:geomhash":"5fd83b01069decaa9c3a5576a3a8f0ef",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1226254407,
-    "wof:lastmodified":1566592273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaozyornyy",
     "wof:parent_id":1108785575,
     "wof:placetype":"locality",

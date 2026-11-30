@@ -26,6 +26,12 @@
     "lbl:bbox":"82.47342,49.95572,82.51342,49.99572",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836271336422: \"dada3d16-5c7d-4a12-8a3a-1faf9e8a7ce9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1484022
+        "gn:id":1484022,
+        "ovtr:id":"dada3d16-5c7d-4a12-8a3a-1faf9e8a7ce9"
     },
     "wof:country":"KZ",
     "wof:geomhash":"d1437e494373a5abc2f82bf8566bdd34",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309878841,
-    "wof:lastmodified":1566591960,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novoyavlenka",
     "wof:parent_id":1108785475,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"84.98,47.81333,85.02,47.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563845367473: \"d898c1ee-2ef5-4cbe-816e-db0e31fd8d0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1524831
+        "gn:id":1524831,
+        "ovtr:id":"d898c1ee-2ef5-4cbe-816e-db0e31fd8d0a"
     },
     "wof:country":"KZ",
     "wof:geomhash":"f3f81827e553ec7e2d09c580efa543f4",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209224647,
-    "wof:lastmodified":1566591602,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chernoirtyshskiy",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

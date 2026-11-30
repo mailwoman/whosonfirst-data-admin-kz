@@ -26,6 +26,12 @@
     "lbl:bbox":"80.33314,45.547,80.37314,45.587",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000383067957: \"1e3dd910-f21e-408f-84ba-8829d494644f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1519807
+        "gn:id":1519807,
+        "ovtr:id":"1e3dd910-f21e-408f-84ba-8829d494644f"
     },
     "wof:country":"KZ",
     "wof:geomhash":"519e178bc5cb4d1e25cac8a7a8707f8a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259894569,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sadovoye",
     "wof:parent_id":1108785417,
     "wof:placetype":"locality",

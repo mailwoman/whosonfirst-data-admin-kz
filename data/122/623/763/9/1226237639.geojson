@@ -26,6 +26,12 @@
     "lbl:bbox":"68.88071,42.24143,68.92071,42.28143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908781319400: \"1ee9d668-abb0-4227-aca2-cdcab75b0e8e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11119509
+        "gn:id":11119509,
+        "ovtr:id":"1ee9d668-abb0-4227-aca2-cdcab75b0e8e"
     },
     "wof:country":"KZ",
     "wof:geomhash":"e41d4a14243e4741986ed15a2c5bac3b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226237639,
-    "wof:lastmodified":1566592283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabulsay",
     "wof:parent_id":1108785581,
     "wof:placetype":"locality",

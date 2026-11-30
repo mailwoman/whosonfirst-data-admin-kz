@@ -26,6 +26,12 @@
     "lbl:bbox":"73.50854,42.85195,73.54854,42.89195",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8518281583548: \"80e5009d-90f5-4a89-8947-f5da62fbb786\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8220823
+        "gn:id":8220823,
+        "ovtr:id":"80e5009d-90f5-4a89-8947-f5da62fbb786"
     },
     "wof:country":"KZ",
     "wof:geomhash":"d29c7f0db10ef42a7d1bb19970eeecaf",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226812697,
-    "wof:lastmodified":1566592221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aral-Kishlak",
     "wof:parent_id":1091691511,
     "wof:placetype":"locality",

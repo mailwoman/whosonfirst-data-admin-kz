@@ -26,6 +26,12 @@
     "lbl:bbox":"72.0265,53.75935,72.0665,53.79935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220711964668: \"5b6ca145-e28b-4eea-89a2-01a337ab9c87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516881
+        "gn:id":1516881,
+        "ovtr:id":"5b6ca145-e28b-4eea-89a2-01a337ab9c87"
     },
     "wof:country":"KZ",
     "wof:geomhash":"971284ba109f0935e06fc3d301cdc719",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259452717,
-    "wof:lastmodified":1566592201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarashilik",
     "wof:parent_id":1108785683,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"69.911,42.06749,69.951,42.10749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155821751081: \"adcd2037-2298-457e-9808-cd4690ced87f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11120511
+        "gn:id":11120511,
+        "ovtr:id":"adcd2037-2298-457e-9808-cd4690ced87f"
     },
     "wof:country":"KZ",
     "wof:geomhash":"a16ccc361813b7f40552d943a08d5334",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209804427,
-    "wof:lastmodified":1566591643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Syrgamak",
     "wof:parent_id":1108785369,
     "wof:placetype":"locality",

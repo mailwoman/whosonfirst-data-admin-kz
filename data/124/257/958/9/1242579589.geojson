@@ -26,6 +26,12 @@
     "lbl:bbox":"70.64388,51.76318,70.68388,51.80318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573868907162: \"59e863a1-2f56-4559-91f2-2dd0e99b1d2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1524162
+        "gn:id":1524162,
+        "ovtr:id":"59e863a1-2f56-4559-91f2-2dd0e99b1d2d"
     },
     "wof:country":"KZ",
     "wof:geomhash":"1c4b19aea21a7b32be15891135cffdd2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242579589,
-    "wof:lastmodified":1566592034,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gulyaypole",
     "wof:parent_id":1108785437,
     "wof:placetype":"locality",

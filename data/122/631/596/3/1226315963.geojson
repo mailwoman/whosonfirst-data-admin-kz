@@ -26,6 +26,12 @@
     "lbl:bbox":"81.24788,47.78725,81.28788,47.82725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8766319643911: \"76d053c2-0df8-4e0a-b6bc-4482d978b260\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1518458
+        "gn:id":1518458,
+        "ovtr:id":"76d053c2-0df8-4e0a-b6bc-4482d978b260"
     },
     "wof:country":"KZ",
     "wof:geomhash":"5174041512841f8f9a7db3f1b1b5841f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226315963,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarbaghatay",
     "wof:parent_id":1108785459,
     "wof:placetype":"locality",

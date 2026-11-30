@@ -26,6 +26,12 @@
     "lbl:bbox":"54.03621,50.50113,54.07621,50.54113",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533641721895: \"b9983b83-cda6-4de1-93af-e9996c446307\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -80,7 +86,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":609748
+        "gn:id":609748,
+        "ovtr:id":"b9983b83-cda6-4de1-93af-e9996c446307"
     },
     "wof:country":"KZ",
     "wof:geomhash":"f07f19d911f5ba24c768189610243703",
@@ -94,7 +101,7 @@
         }
     ],
     "wof:id":1226260883,
-    "wof:lastmodified":1566592229,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaindy",
     "wof:parent_id":1108785711,
     "wof:placetype":"locality",

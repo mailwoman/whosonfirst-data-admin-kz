@@ -26,6 +26,12 @@
     "lbl:bbox":"70.0588,42.21637,70.0988,42.25637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8512424802567: \"f119aeab-f0e9-4f52-91d9-6c7551f25c8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10842144
+        "gn:id":10842144,
+        "ovtr:id":"f119aeab-f0e9-4f52-91d9-6c7551f25c8f"
     },
     "wof:country":"KZ",
     "wof:geomhash":"834d87e2ab1fdd7d166b8fda918f6850",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209024515,
-    "wof:lastmodified":1566591631,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uzynaryk",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

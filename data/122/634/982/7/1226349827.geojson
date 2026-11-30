@@ -26,6 +26,12 @@
     "lbl:bbox":"69.6134,51.91141,69.6534,51.95141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387229595168: \"f238655b-5f9b-40b0-b23c-2d00a9854545\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1520310
+        "gn:id":1520310,
+        "ovtr:id":"f238655b-5f9b-40b0-b23c-2d00a9854545"
     },
     "wof:country":"KZ",
     "wof:geomhash":"6d1a81fcf079d912678b26c27c3918be",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226349827,
-    "wof:lastmodified":1566592244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ostrogorka",
     "wof:parent_id":1108785389,
     "wof:placetype":"locality",

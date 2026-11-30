@@ -26,6 +26,12 @@
     "lbl:bbox":"70.62894,42.68904,70.66894,42.72904",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8162534887633: \"41b06ff2-847b-4f2c-a842-1bffc11314cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1525067
+        "gn:id":1525067,
+        "ovtr:id":"41b06ff2-847b-4f2c-a842-1bffc11314cd"
     },
     "wof:country":"KZ",
     "wof:geomhash":"99eff895664178604c472881a0f2973e",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343537587,
-    "wof:lastmodified":1566591201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bratskoye",
     "wof:parent_id":1108785737,
     "wof:placetype":"locality",

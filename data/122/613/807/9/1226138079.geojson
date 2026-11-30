@@ -26,6 +26,12 @@
     "lbl:bbox":"67.99667,43.88,68.03667,43.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855823193691: \"c8ea811b-48cc-4b20-b31b-255fce578626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1517284
+        "gn:id":1517284,
+        "ovtr:id":"c8ea811b-48cc-4b20-b31b-255fce578626"
     },
     "wof:country":"KZ",
     "wof:geomhash":"6d348e4aa1559944ad8bb3737d4d932e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226138079,
-    "wof:lastmodified":1566592273,
+    "wof:lastmodified":1796066469,
     "wof:name":"Egizqara",
     "wof:parent_id":1108785667,
     "wof:placetype":"locality",

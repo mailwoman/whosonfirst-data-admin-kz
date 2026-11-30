@@ -26,6 +26,12 @@
     "lbl:bbox":"73.99777,44.91984,74.03777,44.95984",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597030997987: \"546c0eaf-bca7-4e23-911d-52d3e78b1c4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -101,6 +107,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1524955,
+        "ovtr:id":"546c0eaf-bca7-4e23-911d-52d3e78b1c4c",
         "wk:page":"Burubaytal"
     },
     "wof:country":"KZ",
@@ -115,7 +122,7 @@
         }
     ],
     "wof:id":1259956211,
-    "wof:lastmodified":1636495715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Burylbaytal",
     "wof:parent_id":1108785485,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"82.93602,48.65782,82.97602,48.69782",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8068362841026: \"6e5ca48b-2b95-441e-9170-d401192c95eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11527250
+        "gn:id":11527250,
+        "ovtr:id":"6e5ca48b-2b95-441e-9170-d401192c95eb"
     },
     "wof:country":"KZ",
     "wof:geomhash":"49524c024163a81b543296f142ab9123",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1309976429,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shughylbay",
     "wof:parent_id":1108785463,
     "wof:placetype":"locality",

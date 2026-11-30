@@ -26,6 +26,12 @@
     "lbl:bbox":"49.73976,49.31769,49.77976,49.35769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8529671621120: \"352e4912-194f-4089-93ef-58b50bab220f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":856955
+        "gn:id":856955,
+        "ovtr:id":"352e4912-194f-4089-93ef-58b50bab220f"
     },
     "wof:country":"KZ",
     "wof:geomhash":"a7e28a1d75a1fdd7a10cb5d695fb5cf3",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276653841,
-    "wof:lastmodified":1566591534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ashchysay",
     "wof:parent_id":1108785703,
     "wof:placetype":"locality",

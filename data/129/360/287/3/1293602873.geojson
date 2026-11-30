@@ -26,6 +26,12 @@
     "lbl:bbox":"76.00895,43.25507,76.04895,43.29507",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714634855867: \"df3d3125-249f-47bf-a64b-c6fa37195940\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1517733
+        "gn:id":1517733,
+        "ovtr:id":"df3d3125-249f-47bf-a64b-c6fa37195940"
     },
     "wof:country":"KZ",
     "wof:geomhash":"90a6fa5eff5c8dd2dda3848d2f413b99",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293602873,
-    "wof:lastmodified":1566591397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ungurtas",
     "wof:parent_id":1108785481,
     "wof:placetype":"locality",

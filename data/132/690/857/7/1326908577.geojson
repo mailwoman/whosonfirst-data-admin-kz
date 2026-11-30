@@ -26,6 +26,12 @@
     "lbl:bbox":"78.50983,52.50655,78.54983,52.54655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8675352525086: \"e25f4900-92d6-4a71-84bf-1e4ebb85c669\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10776496
+        "gn:id":10776496,
+        "ovtr:id":"e25f4900-92d6-4a71-84bf-1e4ebb85c669"
     },
     "wof:country":"KZ",
     "wof:geomhash":"81f018db01fffccdf1fbb263fd40e649",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326908577,
-    "wof:lastmodified":1566591167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurgamys",
     "wof:parent_id":1108785615,
     "wof:placetype":"locality",

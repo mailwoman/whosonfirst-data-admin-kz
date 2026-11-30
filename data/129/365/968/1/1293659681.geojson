@@ -26,6 +26,12 @@
     "lbl:bbox":"83.07821,48.56225,83.11821,48.60225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398802875017: \"70a3acba-4346-479d-90fc-a16693d316ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1517796
+        "gn:id":1517796,
+        "ovtr:id":"70a3acba-4346-479d-90fc-a16693d316ca"
     },
     "wof:country":"KZ",
     "wof:geomhash":"b09ba8a339be4aa26636789f7a42939e",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1293659681,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ulgilimalshy",
     "wof:parent_id":1108785463,
     "wof:placetype":"locality",

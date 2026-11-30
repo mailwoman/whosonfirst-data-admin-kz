@@ -26,6 +26,12 @@
     "lbl:bbox":"67.91863,41.59494,67.95863,41.63494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8994735316004: \"f331b76a-f59b-4737-940f-b075075dabb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10934550
+        "gn:id":10934550,
+        "ovtr:id":"f331b76a-f59b-4737-940f-b075075dabb5"
     },
     "wof:country":"KZ",
     "wof:geomhash":"dad300765160cc8107525c417a6d6c80",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209095305,
-    "wof:lastmodified":1566591544,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baspandy",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

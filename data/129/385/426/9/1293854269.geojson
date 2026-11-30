@@ -26,6 +26,12 @@
     "lbl:bbox":"85.37413,47.24545,85.41413,47.28545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424263574827: \"49865345-9411-4973-ad92-15b827f62127\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1523047
+        "gn:id":1523047,
+        "ovtr:id":"49865345-9411-4973-ad92-15b827f62127"
     },
     "wof:country":"KZ",
     "wof:geomhash":"bbd75aedaa47f114bed4c7e9505998ed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293854269,
-    "wof:lastmodified":1566591366,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaraunggir",
     "wof:parent_id":1108785311,
     "wof:placetype":"locality",

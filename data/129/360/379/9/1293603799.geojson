@@ -26,6 +26,12 @@
     "lbl:bbox":"79.53,45.54667,79.57,45.58667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8828388626537: \"b5457c6e-ebe6-4655-810d-bbbde277788a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1522414
+        "gn:id":1522414,
+        "ovtr:id":"b5457c6e-ebe6-4655-810d-bbbde277788a"
     },
     "wof:country":"KZ",
     "wof:geomhash":"e5f1a6199f172836adc6a99ff66c8cf2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293603799,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kokzhaydak",
     "wof:parent_id":1108785407,
     "wof:placetype":"locality",

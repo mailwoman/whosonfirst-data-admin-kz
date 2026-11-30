@@ -26,6 +26,12 @@
     "lbl:bbox":"55.72016,49.83688,55.76016,49.87688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912898194757: \"edccfffb-f5f5-44fd-88f2-7ea9cd18353b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":828632
+        "gn:id":828632,
+        "ovtr:id":"edccfffb-f5f5-44fd-88f2-7ea9cd18353b"
     },
     "wof:country":"KZ",
     "wof:geomhash":"f5c65e958267ef2c39979b2d45ca0bd2",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209839881,
-    "wof:lastmodified":1566591583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sorbulak",
     "wof:parent_id":1108785491,
     "wof:placetype":"locality",

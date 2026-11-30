@@ -26,6 +26,12 @@
     "lbl:bbox":"69.00477,41.24323,69.04477,41.28323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538510739967: \"29857b9f-4d7f-40fe-88ed-197199cf8437\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1532696
+        "gn:id":1532696,
+        "ovtr:id":"29857b9f-4d7f-40fe-88ed-197199cf8437"
     },
     "wof:country":"KZ",
     "wof:geomhash":"8d49bc97735ef37e6a05dc8f25ac1b2d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293378979,
-    "wof:lastmodified":1566591346,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaunshi",
     "wof:parent_id":1108785693,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"49.08861,50.39167,49.12861,50.43167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8892432414952: \"fbe0000e-1961-496e-82df-4939af8bba13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":608989
+        "gn:id":608989,
+        "ovtr:id":"fbe0000e-1961-496e-82df-4939af8bba13"
     },
     "wof:country":"KZ",
     "wof:geomhash":"352f278eb60f5559f9fb0e2d0034d4e8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1326727353,
-    "wof:lastmodified":1566591096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khayrosh",
     "wof:parent_id":1108785703,
     "wof:placetype":"locality",

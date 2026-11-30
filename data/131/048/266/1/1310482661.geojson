@@ -26,6 +26,12 @@
     "lbl:bbox":"78.2344,51.39953,78.2744,51.43953",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546964147471: \"9b438360-b173-4700-bf1a-c2c1d061241c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1524488
+        "gn:id":1524488,
+        "ovtr:id":"9b438360-b173-4700-bf1a-c2c1d061241c"
     },
     "wof:country":"KZ",
     "wof:geomhash":"294f8b8f123dfc43d563cdb1fbe95495",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1310482661,
-    "wof:lastmodified":1566591810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhuzkaragay",
     "wof:parent_id":1108785559,
     "wof:placetype":"locality",

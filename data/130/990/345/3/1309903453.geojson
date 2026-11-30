@@ -26,6 +26,12 @@
     "lbl:bbox":"51.79667,46.98,51.83667,47.02",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204935477870: \"e9e6d607-cc69-4289-bcd2-3ddc55ec4adb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":608969
+        "gn:id":608969,
+        "ovtr:id":"e9e6d607-cc69-4289-bcd2-3ddc55ec4adb"
     },
     "wof:country":"KZ",
     "wof:geomhash":"02200259a15f742c7cb532a613ba5e70",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309903453,
-    "wof:lastmodified":1566591938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kzyl-Balyk",
     "wof:parent_id":1108785451,
     "wof:placetype":"locality",

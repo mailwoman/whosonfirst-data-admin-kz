@@ -26,6 +26,12 @@
     "lbl:bbox":"83.087,49.06228,83.127,49.10228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8114184007840: \"c23f1e27-401f-4b2b-b4ab-e7b7a68c747a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1521859
+        "gn:id":1521859,
+        "ovtr:id":"c23f1e27-401f-4b2b-b4ab-e7b7a68c747a"
     },
     "wof:country":"KZ",
     "wof:geomhash":"2d6bf3b0486836a325409d57fda428a8",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209929041,
-    "wof:lastmodified":1566591612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kuludzhunskiy",
     "wof:parent_id":1108785463,
     "wof:placetype":"locality",

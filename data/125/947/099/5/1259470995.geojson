@@ -26,6 +26,12 @@
     "lbl:bbox":"75.455,52.00755,75.495,52.04755",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8668127327140: \"1a1ef7ca-95d8-426b-8de1-17b5581953f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1537953
+        "gn:id":1537953,
+        "ovtr:id":"1a1ef7ca-95d8-426b-8de1-17b5581953f4"
     },
     "wof:country":"KZ",
     "wof:geomhash":"252b3362c97f22cbacfecd2885642e9d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259470995,
-    "wof:lastmodified":1566592159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Solnechnyy",
     "wof:parent_id":1108785733,
     "wof:placetype":"locality",

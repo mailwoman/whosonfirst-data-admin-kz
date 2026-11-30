@@ -13,6 +13,12 @@
     "lbl:bbox":"57.39914,49.44912,57.43914,49.48912",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822768991178: \"a8bfc3fc-ca98-4dea-b4a9-fcf4927624e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.1,
@@ -219,6 +225,7 @@
     "wof:concordances":{
         "gn:id":608679,
         "gp:id":2260712,
+        "ovtr:id":"a8bfc3fc-ca98-4dea-b4a9-fcf4927624e9",
         "qs_pg:id":1308070,
         "wd:id":"Q2374438",
         "wk:page":"Kandyagash"
@@ -235,7 +242,7 @@
         }
     ],
     "wof:id":421168749,
-    "wof:lastmodified":1690938447,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oktyabr'",
     "wof:parent_id":85672877,
     "wof:placetype":"locality",

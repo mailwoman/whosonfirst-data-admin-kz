@@ -26,6 +26,12 @@
     "lbl:bbox":"68.94696,41.32378,68.98696,41.36378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784655103930: \"b3f362f1-afa6-4ea5-b803-b983b72a3508\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1536993
+        "gn:id":1536993,
+        "ovtr:id":"b3f362f1-afa6-4ea5-b803-b983b72a3508"
     },
     "wof:country":"KZ",
     "wof:geomhash":"652b76eab4b5de5569305df98f838306",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209799241,
-    "wof:lastmodified":1566591585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kurylys",
     "wof:parent_id":1108785693,
     "wof:placetype":"locality",

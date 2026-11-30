@@ -15,6 +15,17 @@
     "lbl:longitude":59.614077,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 608359: \"Shalqar\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/608359"
+        },
+        {
+            "citation":"Mailwoman gazetteer row 8050782999755: \"9bcfb135-5227-485c-8980-7693f20047f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -156,7 +167,10 @@
         85672877
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":608359,
+        "ovtr:id":"9bcfb135-5227-485c-8980-7693f20047f9"
+    },
     "wof:country":"KZ",
     "wof:created":1499131006,
     "wof:geomhash":"b2437f7cd3eabac0128f7f4a03e76e68",
@@ -169,7 +183,7 @@
         }
     ],
     "wof:id":1141908977,
-    "wof:lastmodified":1636495723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shalqar",
     "wof:parent_id":85672877,
     "wof:placetype":"locality",

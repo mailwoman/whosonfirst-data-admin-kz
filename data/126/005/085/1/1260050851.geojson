@@ -27,6 +27,12 @@
     "lbl:bbox":"62.61778,45.79833,62.65778,45.83833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234425771580: \"6cfd70ea-37cd-46db-a977-f20f0235752f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1521030
+        "gn:id":1521030,
+        "ovtr:id":"6cfd70ea-37cd-46db-a977-f20f0235752f"
     },
     "wof:country":"KZ",
     "wof:geomhash":"1595a6765da3131c7c3552998bec7b68",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260050851,
-    "wof:lastmodified":1566591736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maylybas",
     "wof:parent_id":1108785613,
     "wof:placetype":"locality",

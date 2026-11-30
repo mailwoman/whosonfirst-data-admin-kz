@@ -26,6 +26,12 @@
     "lbl:bbox":"83.25442,49.82541,83.29442,49.86541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038643948443: \"b8b3fcf9-3e50-4322-8473-1abbef4aa594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1518020
+        "gn:id":1518020,
+        "ovtr:id":"b8b3fcf9-3e50-4322-8473-1abbef4aa594"
     },
     "wof:country":"KZ",
     "wof:geomhash":"2f83a1e48ad2d1fe37e8a5b76299ba8e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226157553,
-    "wof:lastmodified":1566592288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Trovglazovka",
     "wof:parent_id":1108785461,
     "wof:placetype":"locality",

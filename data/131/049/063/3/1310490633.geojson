@@ -26,6 +26,12 @@
     "lbl:bbox":"69.74402,42.55085,69.78402,42.59085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673668117737: \"4cd42f23-933c-471a-aee7-771691c0fb62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11120292
+        "gn:id":11120292,
+        "ovtr:id":"4cd42f23-933c-471a-aee7-771691c0fb62"
     },
     "wof:country":"KZ",
     "wof:geomhash":"1ee094b25ab3594eec9fb38a1d9cf1d3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310490633,
-    "wof:lastmodified":1566591818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norzhankorgan",
     "wof:parent_id":1108785595,
     "wof:placetype":"locality",

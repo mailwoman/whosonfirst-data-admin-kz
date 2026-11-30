@@ -26,6 +26,12 @@
     "lbl:bbox":"69.28958,41.43299,69.32958,41.47299",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8447926452035: \"2db3fae5-f631-4d55-8911-e25e2096a5e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10955610
+        "gn:id":10955610,
+        "ovtr:id":"2db3fae5-f631-4d55-8911-e25e2096a5e0"
     },
     "wof:country":"KZ",
     "wof:geomhash":"837c5b370f7f563931c29eb054114143",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226326197,
-    "wof:lastmodified":1566592259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tashkulak",
     "wof:parent_id":1108785693,
     "wof:placetype":"locality",

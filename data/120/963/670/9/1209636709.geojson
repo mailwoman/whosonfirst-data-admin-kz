@@ -27,6 +27,12 @@
     "lbl:bbox":"48.84917,50.55806,48.88917,50.59806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8948042794491: \"496e43b4-ed8c-4c98-ba16-0d7d667e7538\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":609272
+        "gn:id":609272,
+        "ovtr:id":"496e43b4-ed8c-4c98-ba16-0d7d667e7538"
     },
     "wof:country":"KZ",
     "wof:geomhash":"829592cf64724152302e3ce03a631d2e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209636709,
-    "wof:lastmodified":1566591570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kop-Kutur",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

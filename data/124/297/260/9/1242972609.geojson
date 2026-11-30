@@ -26,6 +26,12 @@
     "lbl:bbox":"69.89893,51.82153,69.93893,51.86153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462664278425: \"1779b73b-5284-45ae-8e14-0dbd37be320c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516810
+        "gn:id":1516810,
+        "ovtr:id":"1779b73b-5284-45ae-8e14-0dbd37be320c"
     },
     "wof:country":"KZ",
     "wof:geomhash":"6fe55e0fcf6a3bb550dc4e614adfa925",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242972609,
-    "wof:lastmodified":1566592105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhanaturmys",
     "wof:parent_id":1108785391,
     "wof:placetype":"locality",

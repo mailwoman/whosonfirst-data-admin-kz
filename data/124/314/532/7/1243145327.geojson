@@ -26,6 +26,12 @@
     "lbl:bbox":"81.875,47.86164,81.915,47.90164",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400063192961: \"78a72c33-b89d-49fd-958f-af7f6848da1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1517296
+        "gn:id":1517296,
+        "ovtr:id":"78a72c33-b89d-49fd-958f-af7f6848da1e"
     },
     "wof:country":"KZ",
     "wof:geomhash":"e1b5bd3f0c0649652e09b1cf30179fd2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243145327,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Egindibulaq",
     "wof:parent_id":1108785469,
     "wof:placetype":"locality",

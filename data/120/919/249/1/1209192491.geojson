@@ -26,6 +26,12 @@
     "lbl:bbox":"77.1083,52.30167,77.1483,52.34167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831684465336: \"af9a3d8f-ded6-4d32-9bbe-cf46fe5005b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516538
+        "gn:id":1516538,
+        "ovtr:id":"af9a3d8f-ded6-4d32-9bbe-cf46fe5005b9"
     },
     "wof:country":"KZ",
     "wof:geomhash":"a850239f9627715b72e996cab41d35c8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1209192491,
-    "wof:lastmodified":1566591650,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhetekshi",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"82.68897,48.0658,82.72897,48.1058",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410772154566: \"83c220a2-bd54-4fde-abc5-72f3773c5b66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516769
+        "gn:id":1516769,
+        "ovtr:id":"83c220a2-bd54-4fde-abc5-72f3773c5b66"
     },
     "wof:country":"KZ",
     "wof:geomhash":"b16353c1af356bebe06d64d86b069f18",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259698335,
-    "wof:lastmodified":1566592192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhantikey",
     "wof:parent_id":1108785469,
     "wof:placetype":"locality",

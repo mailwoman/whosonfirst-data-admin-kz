@@ -26,6 +26,12 @@
     "lbl:bbox":"80.62227,47.72268,80.66227,47.76268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8181530568638: \"6d197e45-753b-4773-b573-f40bf20f6409\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1519156
+        "gn:id":1519156,
+        "ovtr:id":"6d197e45-753b-4773-b573-f40bf20f6409"
     },
     "wof:country":"KZ",
     "wof:geomhash":"52439781f44af7e8d91d0698fb88c4f8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1243041121,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shyngqozha",
     "wof:parent_id":1108785459,
     "wof:placetype":"locality",

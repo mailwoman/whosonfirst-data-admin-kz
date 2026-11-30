@@ -26,6 +26,12 @@
     "lbl:bbox":"84.48758,49.19245,84.52758,49.23245",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770305623779: \"de186fa2-9f69-42a7-865c-bdc0706430d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1525197
+        "gn:id":1525197,
+        "ovtr:id":"de186fa2-9f69-42a7-865c-bdc0706430d7"
     },
     "wof:country":"KZ",
     "wof:geomhash":"3ec8d2e76c537e1f001293726cc66a15",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1259453423,
-    "wof:lastmodified":1566592201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bol'shenarymskoye",
     "wof:parent_id":1108785313,
     "wof:placetype":"locality",

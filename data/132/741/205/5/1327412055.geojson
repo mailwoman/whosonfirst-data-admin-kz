@@ -26,6 +26,12 @@
     "lbl:bbox":"76.83964,52.37133,76.87964,52.41133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745127202529: \"f99edd58-b269-4d0a-8745-b4dff5ce3cbd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1520237
+        "gn:id":1520237,
+        "ovtr:id":"f99edd58-b269-4d0a-8745-b4dff5ce3cbd"
     },
     "wof:country":"KZ",
     "wof:geomhash":"3d49ef47a4f6a66b03f0b77380c2d462",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327412055,
-    "wof:lastmodified":1566591137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pavlodarskoye",
     "wof:parent_id":1108785561,
     "wof:placetype":"locality",

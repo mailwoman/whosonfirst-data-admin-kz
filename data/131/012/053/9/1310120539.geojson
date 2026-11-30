@@ -26,6 +26,12 @@
     "lbl:bbox":"83.14667,47.68,83.18667,47.72",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193205276613: \"788000c2-5976-4c60-8d34-e31c0b511e8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516606
+        "gn:id":1516606,
+        "ovtr:id":"788000c2-5976-4c60-8d34-e31c0b511e8b"
     },
     "wof:country":"KZ",
     "wof:geomhash":"8e2177eafa851f3d810dca32ceceea03",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310120539,
-    "wof:lastmodified":1566591806,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zherinskiy",
     "wof:parent_id":1108785469,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"61.18268,52.99735,61.22268,53.03735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933787086298: \"54747f14-34f8-47cf-874b-7a4ded2f4e52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1541066
+        "gn:id":1541066,
+        "ovtr:id":"54747f14-34f8-47cf-874b-7a4ded2f4e52"
     },
     "wof:country":"KZ",
     "wof:geomhash":"470f30bbb3cfdc0e7940bbf874f75b49",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276857669,
-    "wof:lastmodified":1566591496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prirechnyy",
     "wof:parent_id":1108785661,
     "wof:placetype":"locality",

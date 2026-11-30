@@ -26,6 +26,12 @@
     "lbl:bbox":"79.74405,44.12505,79.78405,44.16505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8640765380734: \"c28443be-46ac-49d3-9375-b40e2026e6e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1526840
+        "gn:id":1526840,
+        "ovtr:id":"c28443be-46ac-49d3-9375-b40e2026e6e5"
     },
     "wof:country":"KZ",
     "wof:geomhash":"76e550eb11087c518b2653c7ebce19ed",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326448803,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akdzhazyk",
     "wof:parent_id":1108785409,
     "wof:placetype":"locality",

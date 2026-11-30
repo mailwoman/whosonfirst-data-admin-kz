@@ -26,6 +26,12 @@
     "lbl:bbox":"69.6506,43.67291,69.6906,43.71291",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656707680428: \"491fed69-9e1c-4827-ae2d-51ff784e9647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10427247
+        "gn:id":10427247,
+        "ovtr:id":"491fed69-9e1c-4827-ae2d-51ff784e9647"
     },
     "wof:country":"KZ",
     "wof:geomhash":"b2ff0677a073a98bb5750b7440de2a61",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1242944025,
-    "wof:lastmodified":1566592043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhdanov",
     "wof:parent_id":1108785511,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"80.88568,47.44745,80.92568,47.48745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031533951475: \"aa60d176-8321-41a0-b9c7-119caf373421\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516454
+        "gn:id":1516454,
+        "ovtr:id":"aa60d176-8321-41a0-b9c7-119caf373421"
     },
     "wof:country":"KZ",
     "wof:geomhash":"3daa48524670fbc200ff3482c5cf3b0d",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209598289,
-    "wof:lastmodified":1566591615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aqshauli",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"83.89667,50.59667,83.93667,50.63667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8548841563508: \"6c2d57c2-864f-4166-bec7-f7ffec994798\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1519864
+        "gn:id":1519864,
+        "ovtr:id":"6c2d57c2-864f-4166-bec7-f7ffec994798"
     },
     "wof:country":"KZ",
     "wof:geomhash":"aa5d37ce57540279ca7f0cd886432cfa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259898011,
-    "wof:lastmodified":1566592199,
+    "wof:lastmodified":1796066469,
     "wof:name":"Romanovskiy",
     "wof:parent_id":1108785719,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"82.5121,48.74321,82.5521,48.78321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876832852832: \"ac52c6a1-aac1-4c46-9872-fcac00285093\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11527252
+        "gn:id":11527252,
+        "ovtr:id":"ac52c6a1-aac1-4c46-9872-fcac00285093"
     },
     "wof:country":"KZ",
     "wof:geomhash":"51527c1b7cf7527e4a45c7dcb7665b54",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1209889285,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhansary",
     "wof:parent_id":1108785463,
     "wof:placetype":"locality",

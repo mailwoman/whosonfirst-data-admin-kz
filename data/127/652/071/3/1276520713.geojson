@@ -26,6 +26,12 @@
     "lbl:bbox":"79.71333,47.06333,79.75333,47.10333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8359899901955: \"93a50bb8-3d6e-457a-af50-752e0af5e952\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1516478
+        "gn:id":1516478,
+        "ovtr:id":"93a50bb8-3d6e-457a-af50-752e0af5e952"
     },
     "wof:country":"KZ",
     "wof:geomhash":"fcff2c93a14834170f72826bb0d859fd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276520713,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhuzaghash",
     "wof:parent_id":1108785459,
     "wof:placetype":"locality",

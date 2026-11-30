@@ -26,6 +26,12 @@
     "lbl:bbox":"71.99484,42.93199,72.03484,42.97199",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974339213053: \"88a3240c-0fc1-4125-88b1-a3f9b4f91225\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11010528
+        "gn:id":11010528,
+        "ovtr:id":"88a3240c-0fc1-4125-88b1-a3f9b4f91225"
     },
     "wof:country":"KZ",
     "wof:geomhash":"e58d38846361767dd8dd169dc40a3015",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293461269,
-    "wof:lastmodified":1566591357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mamay-Kaindy",
     "wof:parent_id":1108785489,
     "wof:placetype":"locality",

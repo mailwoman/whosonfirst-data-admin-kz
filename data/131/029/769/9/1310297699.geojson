@@ -27,6 +27,12 @@
     "lbl:bbox":"48.80222,46.47444,48.84222,46.51444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752538155370: \"28ed0623-9a15-494e-91b1-8c9edd0e0f08\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":607928
+        "gn:id":607928,
+        "ovtr:id":"28ed0623-9a15-494e-91b1-8c9edd0e0f08"
     },
     "wof:country":"KZ",
     "wof:geomhash":"e3daabb995ffbfa981137dc9f1667ac6",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1310297699,
-    "wof:lastmodified":1566591854,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhana-Aul",
     "wof:parent_id":1108785299,
     "wof:placetype":"locality",

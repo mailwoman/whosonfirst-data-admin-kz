@@ -26,6 +26,12 @@
     "lbl:bbox":"61.2826,52.18998,61.3226,52.22998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856354921606: \"a79f0bc6-c251-4047-84f2-0824521340a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1520040
+        "gn:id":1520040,
+        "ovtr:id":"a79f0bc6-c251-4047-84f2-0824521340a5"
     },
     "wof:country":"KZ",
     "wof:geomhash":"b627ebba8c4f8bd13408477b06fcf6c2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343934241,
-    "wof:lastmodified":1566591262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Prigorodnyy",
     "wof:parent_id":1108785525,
     "wof:placetype":"locality",

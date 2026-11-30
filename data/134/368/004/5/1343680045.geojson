@@ -26,6 +26,12 @@
     "lbl:bbox":"81.5866,50.61454,81.6266,50.65454",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8166008953718: \"9f02d799-63a9-48b6-9dbb-b8f80b271e49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1519781
+        "gn:id":1519781,
+        "ovtr:id":"9f02d799-63a9-48b6-9dbb-b8f80b271e49"
     },
     "wof:country":"KZ",
     "wof:geomhash":"07e0969950929d1a7fd53e0fe5569e78",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343680045,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sakhnovka",
     "wof:parent_id":1108785305,
     "wof:placetype":"locality",

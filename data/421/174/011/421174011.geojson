@@ -13,6 +13,12 @@
     "lbl:bbox":"70.3977,52.61373,70.4377,52.65373",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088157401548: \"c61a0c5e-9169-4d4d-bc9f-c7f55ed5294a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.1,
@@ -250,6 +256,7 @@
     "wof:concordances":{
         "gn:id":1521230,
         "gp:id":2264665,
+        "ovtr:id":"c61a0c5e-9169-4d4d-bc9f-c7f55ed5294a",
         "qs_pg:id":658703,
         "wd:id":"Q1019392",
         "wk:page":"Makinsk"
@@ -266,7 +273,7 @@
         }
     ],
     "wof:id":421174011,
-    "wof:lastmodified":1690938463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makinsk",
     "wof:parent_id":85672897,
     "wof:placetype":"locality",

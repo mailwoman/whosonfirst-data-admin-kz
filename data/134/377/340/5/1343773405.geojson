@@ -26,6 +26,12 @@
     "lbl:bbox":"69.1613,50.87686,69.2013,50.91686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8057551784653: \"e164c3a5-d5f2-4932-9391-7d3685700985\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1523503
+        "gn:id":1523503,
+        "ovtr:id":"e164c3a5-d5f2-4932-9391-7d3685700985"
     },
     "wof:country":"KZ",
     "wof:geomhash":"e5abc2da09ed21a9d48e38638eb59b5a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343773405,
-    "wof:lastmodified":1566591234,
+    "wof:lastmodified":1796066469,
     "wof:name":"Konyrtybek",
     "wof:parent_id":1108785503,
     "wof:placetype":"locality",

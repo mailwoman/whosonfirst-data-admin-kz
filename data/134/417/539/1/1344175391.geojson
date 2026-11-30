@@ -26,6 +26,12 @@
     "lbl:bbox":"82.56566,46.85402,82.60566,46.89402",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158353744864: \"df9f5663-0411-47c1-8d26-fe35bf3aa48e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1521245
+        "gn:id":1521245,
+        "ovtr:id":"df9f5663-0411-47c1-8d26-fe35bf3aa48e"
     },
     "wof:country":"KZ",
     "wof:geomhash":"573e6002e947a972a4805b43e3741abf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344175391,
-    "wof:lastmodified":1795731980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qarabuta",
     "wof:parent_id":1108785729,
     "wof:placetype":"locality",

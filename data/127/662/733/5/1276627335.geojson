@@ -26,6 +26,12 @@
     "lbl:bbox":"68.20125,52.62106,68.24125,52.66106",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614289811172: \"4814cbc9-337c-4599-9209-bc752135b5db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -58,7 +64,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1517007
+        "gn:id":1517007,
+        "ovtr:id":"4814cbc9-337c-4599-9209-bc752135b5db"
     },
     "wof:country":"KZ",
     "wof:geomhash":"28a43ffe23673e06518da6b49a0e8e7a",
@@ -72,7 +79,7 @@
         }
     ],
     "wof:id":1276627335,
-    "wof:lastmodified":1566591530,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhaksy-Zhangyztau",
     "wof:parent_id":1108785579,
     "wof:placetype":"locality",

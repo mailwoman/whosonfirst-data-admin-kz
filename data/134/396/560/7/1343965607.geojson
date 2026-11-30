@@ -26,6 +26,12 @@
     "lbl:bbox":"65.80146,51.62818,65.84146,51.66818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900046742142: \"6e836ee1-2280-4db2-a6d8-f439935ba2e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1523799
+        "gn:id":1523799,
+        "ovtr:id":"6e836ee1-2280-4db2-a6d8-f439935ba2e9"
     },
     "wof:country":"KZ",
     "wof:geomhash":"35be529ce5659beebd90e237abc51643",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1343965607,
-    "wof:lastmodified":1566591195,
+    "wof:lastmodified":1796066469,
     "wof:name":"Internatsional'nyy",
     "wof:parent_id":1108785621,
     "wof:placetype":"locality",

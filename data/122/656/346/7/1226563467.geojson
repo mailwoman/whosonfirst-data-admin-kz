@@ -26,6 +26,12 @@
     "lbl:bbox":"52.90914,51.09898,52.94914,51.13898",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992787447464: \"e2ebe42f-f795-4e44-9558-febaa69f509e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -116,7 +122,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":610454
+        "gn:id":610454,
+        "ovtr:id":"e2ebe42f-f795-4e44-9558-febaa69f509e"
     },
     "wof:country":"KZ",
     "wof:geomhash":"20db0d6217432091fbed653f1ef4a712",
@@ -130,7 +137,7 @@
         }
     ],
     "wof:id":1226563467,
-    "wof:lastmodified":1566592253,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kim",
     "wof:parent_id":1108785325,
     "wof:placetype":"locality",

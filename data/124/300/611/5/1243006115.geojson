@@ -26,6 +26,12 @@
     "lbl:bbox":"56.78,50.76333,56.82,50.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582769806165: \"3d677472-1605-479f-9e01-26c4724801a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":609548
+        "gn:id":609548,
+        "ovtr:id":"3d677472-1605-479f-9e01-26c4724801a2"
     },
     "wof:country":"KZ",
     "wof:geomhash":"ac654be114da0dfb4f9b717735b78113",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243006115,
-    "wof:lastmodified":1566592008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karatausay",
     "wof:parent_id":1108785323,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"70.3651,50.83145,70.4051,50.87145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372750184698: \"c710228e-7c25-4bfa-ba75-6e16a9a53df3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1523038
+        "gn:id":1523038,
+        "ovtr:id":"c710228e-7c25-4bfa-ba75-6e16a9a53df3"
     },
     "wof:country":"KZ",
     "wof:geomhash":"6918819d92549965bd69d869ea418db5",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209226395,
-    "wof:lastmodified":1566591604,
+    "wof:lastmodified":1796066469,
     "wof:name":"Qaraegin",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

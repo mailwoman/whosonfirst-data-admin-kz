@@ -26,6 +26,12 @@
     "lbl:bbox":"62.64638,52.27294,62.68638,52.31294",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545076451175: \"ea6c6c25-fc38-4826-be80-b6d01cc7c1ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1523652
+        "gn:id":1523652,
+        "ovtr:id":"ea6c6c25-fc38-4826-be80-b6d01cc7c1ce"
     },
     "wof:country":"KZ",
     "wof:geomhash":"f0a42e252c688e7a4d2a651ff1b402cf",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1243151481,
-    "wof:lastmodified":1566592060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kayyndykol'",
     "wof:parent_id":1108785535,
     "wof:placetype":"locality",

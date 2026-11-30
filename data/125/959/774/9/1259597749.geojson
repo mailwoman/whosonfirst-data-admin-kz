@@ -27,6 +27,12 @@
     "lbl:bbox":"83.34667,50.73,83.38667,50.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881584958393: \"770958a5-5b4e-461c-9340-5ca4b8891914\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1520260
+        "gn:id":1520260,
+        "ovtr:id":"770958a5-5b4e-461c-9340-5ca4b8891914"
     },
     "wof:country":"KZ",
     "wof:geomhash":"653265750cf8ae289874ef6d1996f95b",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259597749,
-    "wof:lastmodified":1566592183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pakhotnyy",
     "wof:parent_id":1108785307,
     "wof:placetype":"locality",

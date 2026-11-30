@@ -26,6 +26,12 @@
     "lbl:bbox":"62.59931,52.57544,62.63931,52.61544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792081727131: \"952648a4-2fc4-4680-9895-f081efb0066a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1520438
+        "gn:id":1520438,
+        "ovtr:id":"952648a4-2fc4-4680-9895-f081efb0066a"
     },
     "wof:country":"KZ",
     "wof:geomhash":"4d50449623e2bf41ebea8d500177147a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226024157,
-    "wof:lastmodified":1566592246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oktyabr'skiy",
     "wof:parent_id":1108785535,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"47.79667,50.19667,47.83667,50.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780475563773: \"3c554487-568e-4fe1-b71a-e7e507cc54c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":607672
+        "gn:id":607672,
+        "ovtr:id":"3c554487-568e-4fe1-b71a-e7e507cc54c4"
     },
     "wof:country":"KZ",
     "wof:geomhash":"4c4b1d9964b8c43df9ffed3d381c51ee",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310319955,
-    "wof:lastmodified":1566591832,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zhaksybay",
     "wof:parent_id":1108785327,
     "wof:placetype":"locality",

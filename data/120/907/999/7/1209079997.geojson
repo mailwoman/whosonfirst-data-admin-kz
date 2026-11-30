@@ -26,6 +26,12 @@
     "lbl:bbox":"66.23,44.41333,66.27,44.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734463441826: \"73acb2f9-b7de-473b-8456-4d466dcd4319\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1518445
+        "gn:id":1518445,
+        "ovtr:id":"73acb2f9-b7de-473b-8456-4d466dcd4319"
     },
     "wof:country":"KZ",
     "wof:geomhash":"b27015fad414e7c7b3ddf1177aba52f9",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209079997,
-    "wof:lastmodified":1566591546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tartugay",
     "wof:parent_id":85632307,
     "wof:placetype":"locality",

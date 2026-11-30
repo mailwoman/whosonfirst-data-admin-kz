@@ -26,6 +26,12 @@
     "lbl:bbox":"68.16297,42.12532,68.20297,42.16532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220553269218: \"cd487bfc-6389-4c98-987c-44d1231214bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11119382
+        "gn:id":11119382,
+        "ovtr:id":"cd487bfc-6389-4c98-987c-44d1231214bd"
     },
     "wof:country":"KZ",
     "wof:geomhash":"1165cf50db7071908a5e85f0209b01cc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226431419,
-    "wof:lastmodified":1566592222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shugurli",
     "wof:parent_id":1108785581,
     "wof:placetype":"locality",

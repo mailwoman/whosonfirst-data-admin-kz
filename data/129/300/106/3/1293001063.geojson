@@ -26,6 +26,12 @@
     "lbl:bbox":"58.26333,49.04667,58.30333,49.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819468972703: \"03232ba2-aaa8-46f7-91d0-552a6e471162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":608700
+        "gn:id":608700,
+        "ovtr:id":"03232ba2-aaa8-46f7-91d0-552a6e471162"
     },
     "wof:country":"KZ",
     "wof:geomhash":"dfa813b8e0451509cd1f8b56168b401a",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293001063,
-    "wof:lastmodified":1566591335,
+    "wof:lastmodified":1796066469,
     "wof:name":"Novouspenskiy",
     "wof:parent_id":1108785725,
     "wof:placetype":"locality",

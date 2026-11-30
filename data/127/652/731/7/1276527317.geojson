@@ -26,6 +26,12 @@
     "lbl:bbox":"62.08054,53.83095,62.12054,53.87095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628487407184: \"51b70c7e-b5fc-484c-ac0a-7c5bd24a3106\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11416960
+        "gn:id":11416960,
+        "ovtr:id":"51b70c7e-b5fc-484c-ac0a-7c5bd24a3106"
     },
     "wof:country":"KZ",
     "wof:geomhash":"798b4b0e192356bbd728ec0e20fb6114",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276527317,
-    "wof:lastmodified":1566591519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nauchnyy",
     "wof:parent_id":1108785333,
     "wof:placetype":"locality",
